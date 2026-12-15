@@ -8,15 +8,15 @@ I explain AI, data and business in plain Egyptian Arabic, with numbers and MBA-l
 
 ## Open source
 
-[**work-smarter-kits**](https://github.com/itsmahmoodfathi/work-smarter-kits): free plugins for Claude Code and other AI assistants. Install once, get every kit and every update.
+Free plugins for Claude Code and other AI assistants. Each one has its own repo; [**plugins**](https://github.com/itsmahmoodfathi/plugins) is the catalog that installs any of them with one command.
 
-| Kit | What it does |
+| Plugin | What it does |
 |---|---|
-| **project-os** | Gives any AI project a memory that does not go stale: AGENTS.md rules, a handoff file, project instructions that point to the files. |
-| **creator-studio** | An AI content studio you customise: scripts and hooks, voice note or camera take to captioned vertical video, clips, carousels, posting packs for 7 platforms. |
-| **mena-job-search** | Job search for Egypt and the Middle East: local boards, fit checks, ATS-safe CVs in English or Arabic, outreach, interviews and a tracker. |
+| [project-os](https://github.com/itsmahmoodfathi/project-os) | Gives any AI project a memory that does not go stale: AGENTS.md rules, a handoff file, project instructions that point to the files. |
+| [creator-studio](https://github.com/itsmahmoodfathi/creator-studio) | An AI content studio you customise: scripts and hooks, voice note or camera take to captioned vertical video, clips, carousels, posting packs for 7 platforms. |
+| [mena-job-search](https://github.com/itsmahmoodfathi/mena-job-search) | Job search for Egypt and the Middle East: local boards, fit checks, ATS-safe CVs in English or Arabic, outreach, interviews and a tracker. |
 
 ```
-/plugin marketplace add itsmahmoodfathi/work-smarter-kits
-/plugin install project-os@work-smarter-kits
+/plugin marketplace add itsmahmoodfathi/plugins
+/plugin install project-os@itsmahmoodfathi
 ```
