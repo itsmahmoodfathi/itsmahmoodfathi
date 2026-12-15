@@ -1,9 +1,9 @@
 # Hi, I'm Mahmood 👋
 
-I explain AI, data and business in plain Egyptian Arabic, with MBA-level frameworks and real examples from nine years in BI.
+I explain AI, data and business in plain Egyptian Arabic, with numbers and MBA-level frameworks, from 10 years in data and business.
 
-- 📊 BI and data analytics, MBA candidate, 2x Google Certified (Data Analytics, Project Management)
-- 🎥 Videos and posts as **@itsmahmoodfathi** on YouTube, LinkedIn, Instagram, TikTok, Facebook, Threads and X
+- 📊 Business strategy and analytics, MBA candidate (Global Management), 2x Google Certified
+- 🎥 Videos and posts as **@itsmahmoodfathi** on [YouTube](https://www.youtube.com/@itsmahmoodfathi) and six other platforms ([all links](https://linktr.ee/itsmahmoodfathi))
 - 🧰 Building free, open source kits that help anyone work smarter with AI
 
 ## Open source
