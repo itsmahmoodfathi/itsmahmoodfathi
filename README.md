@@ -8,14 +8,15 @@ I explain AI, data and business in plain Egyptian Arabic, with numbers and MBA-l
 
 ## Open source
 
-| Project | What it does |
-|---|---|
-| [work-smarter-kits](https://github.com/itsmahmoodfathi/work-smarter-kits) | Plugins for Claude Code and other AI assistants. First kit: **Project OS**, the folder structure that gives any AI project a memory that does not go stale (AGENTS.md, a handoff file, project instructions that point to the files). |
+[**work-smarter-kits**](https://github.com/itsmahmoodfathi/work-smarter-kits): free plugins for Claude Code and other AI assistants. Install once, get every kit and every update.
 
-Install Project OS in Claude Code:
+| Kit | What it does |
+|---|---|
+| **project-os** | Gives any AI project a memory that does not go stale: AGENTS.md rules, a handoff file, project instructions that point to the files. |
+| **creator-studio** | An AI content studio you customise: scripts and hooks, voice note or camera take to captioned vertical video, clips, carousels, posting packs for 7 platforms. |
+| **mena-job-search** | Job search for Egypt and the Middle East: local boards, fit checks, ATS-safe CVs in English or Arabic, outreach, interviews and a tracker. |
+
 ```
 /plugin marketplace add itsmahmoodfathi/work-smarter-kits
 /plugin install project-os@work-smarter-kits
 ```
-
-More kits are coming to the same repo: a content creation studio kit and a career kit for Egypt and the Middle East.
