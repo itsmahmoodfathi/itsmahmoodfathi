@@ -12,11 +12,11 @@ Free plugins for Claude Code and other AI assistants. Each one has its own repo;
 
 | Plugin | What it does |
 |---|---|
-| [project-os](https://github.com/itsmahmoodfathi/project-os) | Gives any AI project a memory that does not go stale: AGENTS.md rules, a handoff file, project instructions that point to the files. |
-| [creator-studio](https://github.com/itsmahmoodfathi/creator-studio) | An AI content studio you customise: scripts and hooks, voice note or camera take to captioned vertical video, clips, carousels, posting packs for 7 platforms. |
-| [mena-job-search](https://github.com/itsmahmoodfathi/mena-job-search) | Job search for Egypt and the Middle East: local boards, fit checks, ATS-safe CVs in English or Arabic, outreach, interviews and a tracker. |
+| [ai-project-setup](https://github.com/itsmahmoodfathi/ai-project-setup) | Gives any AI project a memory that does not go stale: AGENTS.md rules, a handoff file, project instructions that point to the files. |
+| [ai-creator-studio](https://github.com/itsmahmoodfathi/ai-creator-studio) | An AI content studio you customise: scripts and hooks, voice note or camera take to captioned vertical video, clips, carousels, posting packs for 7 platforms. |
+| [wazifa](https://github.com/itsmahmoodfathi/wazifa) | Wazifa (وظيفة, "job"): job search for Egypt and the Middle East: local boards, fit checks, ATS-safe CVs in English or Arabic, outreach, interviews and a tracker. |
 
 ```
 /plugin marketplace add itsmahmoodfathi/plugins
-/plugin install project-os@itsmahmoodfathi
+/plugin install ai-project-setup@itsmahmoodfathi
 ```
