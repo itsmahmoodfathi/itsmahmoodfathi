@@ -14,7 +14,7 @@ They work in Claude, the ChatGPT desktop app, Codex, Gemini CLI, Cursor and Copi
 | <a href="https://github.com/itsmahmoodfathi/ai-creator-studio"><img src="https://github.com/itsmahmoodfathi/ai-creator-studio/raw/main/assets/icon.png" width="56" alt=""></a> | [**AI Creator Studio**](https://github.com/itsmahmoodfathi/ai-creator-studio) | Turn your voice into a finished video, a carousel and posts |
 | <a href="https://github.com/itsmahmoodfathi/ai-project-setup"><img src="https://github.com/itsmahmoodfathi/ai-project-setup/raw/main/assets/icon.png" width="56" alt=""></a> | [**AI Project Setup**](https://github.com/itsmahmoodfathi/ai-project-setup) | Your AI remembers the rules and the next step, in any tool |
 
-**Quick start:** in the Claude app, open **Customize**, **Plugins**, **Add**, **Add marketplace**, and paste `itsmahmoodfathi/plugins`. Using another tool? See the [catalog](https://github.com/itsmahmoodfathi/plugins#install).
+**Quick start:** in the Claude app, open **Plugins**, **Add**, **Add marketplace**, and paste `itsmahmoodfathi/plugins`. Using another tool? See the [catalog](https://github.com/itsmahmoodfathi/plugins#install).
 
 <div dir="rtl">
 
