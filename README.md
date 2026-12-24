@@ -1,4 +1,4 @@
-<p align="center"><img alt="Mahmood Fathi. AI, data and business in plain Egyptian Arabic" src="assets/readme-banner.png" width="100%"></p>
+<p align="center"><img alt="Mahmood Fathi. AI, data and business in plain Egyptian Arabic" src="assets/readme-banner.svg" width="100%"></p>
 
 I explain AI, data and business in plain Egyptian Arabic, and I build free tools that help anyone work smarter with AI. MBA candidate (Global Management), 2x Google Certified, based in Cairo.
 
