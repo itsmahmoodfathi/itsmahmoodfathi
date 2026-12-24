@@ -4,9 +4,13 @@ I explain AI, data and business in plain Egyptian Arabic, and I build free tools
 
 **[YouTube](https://www.youtube.com/@itsmahmoodfathi)** · **[All my links](https://linktr.ee/itsmahmoodfathi)** · **@itsmahmoodfathi** everywhere
 
-## Free plugins for your AI tool
+## Free plugins for any AI tool
 
-They work in Claude, the ChatGPT desktop app, Codex, Gemini CLI, Cursor and Copilot. Each page has a demo and simple steps, in English and Arabic.
+<a href="https://github.com/itsmahmoodfathi/plugins"><img alt="Open the plugins page: Wazifa, AI Creator Studio, AI Project Setup" src="https://github.com/itsmahmoodfathi/plugins/raw/main/assets/readme-hero.svg" width="100%"></a>
+
+### [Open the plugins page: all three in one place](https://github.com/itsmahmoodfathi/plugins)
+
+Add it once to Claude, the ChatGPT desktop app, Codex, Gemini CLI, Cursor or Copilot, then pick what you need. Or go straight to one plugin:
 
 | | Plugin | What it does |
 |---|---|---|
@@ -14,10 +18,10 @@ They work in Claude, the ChatGPT desktop app, Codex, Gemini CLI, Cursor and Copi
 | <a href="https://github.com/itsmahmoodfathi/ai-creator-studio"><img src="https://github.com/itsmahmoodfathi/ai-creator-studio/raw/main/assets/icon.png" width="56" alt=""></a> | [**AI Creator Studio**](https://github.com/itsmahmoodfathi/ai-creator-studio) | Turn your voice into a finished video, a carousel and posts |
 | <a href="https://github.com/itsmahmoodfathi/ai-project-setup"><img src="https://github.com/itsmahmoodfathi/ai-project-setup/raw/main/assets/icon.png" width="56" alt=""></a> | [**AI Project Setup**](https://github.com/itsmahmoodfathi/ai-project-setup) | Your AI remembers the rules and the next step, in any tool |
 
-**Quick start:** in the Claude app, open **Plugins**, **Add**, **Add marketplace**, and paste `itsmahmoodfathi/plugins`. Using another tool? See the [catalog](https://github.com/itsmahmoodfathi/plugins#install).
+**Quick start:** in the Claude app, open **Plugins**, **Add**, **Add marketplace**, and paste `itsmahmoodfathi/plugins`. Using another tool? [Steps for each one](https://github.com/itsmahmoodfathi/plugins#install).
 
 <div dir="rtl">
 
-بشرح الـ AI والداتا والبزنس بالمصري البسيط، وبعمل أدوات مجانية تساعد أي حد يشتغل أذكى. [ابدأ من هنا](https://github.com/itsmahmoodfathi/plugins/blob/main/README.ar.md).
+بشرح الـ AI والداتا والبزنس بالمصري البسيط، وبعمل أدوات مجانية تساعد أي حد يشتغل أذكى. **[كل الإضافات في صفحة واحدة](https://github.com/itsmahmoodfathi/plugins/blob/main/README.ar.md)**
 
 </div>
