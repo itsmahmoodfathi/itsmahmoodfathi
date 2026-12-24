@@ -4,8 +4,6 @@ I explain AI, data and business in plain Egyptian Arabic, and I build free tools
 
 **[YouTube](https://www.youtube.com/@itsmahmoodfathi)** · **[All my links](https://linktr.ee/itsmahmoodfathi)** · **@itsmahmoodfathi** everywhere
 
-## Free plugins for any AI tool
-
 <a href="https://github.com/itsmahmoodfathi/plugins"><img alt="Open the plugins page: Wazifa, AI Creator Studio, AI Project Setup" src="https://github.com/itsmahmoodfathi/plugins/raw/main/assets/readme-hero.svg" width="100%"></a>
 
 ### [Open the plugins page: all three in one place](https://github.com/itsmahmoodfathi/plugins)
